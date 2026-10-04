@@ -464,6 +464,21 @@ article .icon {
   border-color: rgb(163, 163, 163);
 }
 
+.play-button {
+  display: inline-block;
+  padding: 10px 18px;
+  background-color: #333;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+  margin: 8px 0 16px;
+}
+
+.play-button:hover {
+  opacity: 0.85;
+}
+
 /* CONTACT */
 
 #contact {
